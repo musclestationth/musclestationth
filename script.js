@@ -357,7 +357,7 @@ const products = {
       { name: "MastE Meditech 200mg", price: 1500, image: "images/maste-medi.png" },
       { name: "MastE Beligas 200mg", price: 2040, image: "images/maste-beligas.png" },
       { name: "MastE Synctech 200mg", price: 1600, image: "images/maste-sync.png" },
-      { name: "MastE SAAnabolic 200mg", price: 1700, image: "images/maste-sa.png" },
+      { name: "MastE SAAnabolic 200mg", price: 2400, image: "images/maste-sa.png" },
       { name: "MastE Platinum 200mg", price: 1900, image: "images/maste-plat.png" },
       { name: "MastE BPMedical 200mg", price: 2300, image: "images/maste-bp.png" }
      // { name: "MastE AlphaPharma 200mg", price: 0, image: "images/maste-alpha.png" }
