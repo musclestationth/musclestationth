@@ -154,11 +154,11 @@ const products = {
       { name: "Anavar AlphaPharma 10mg50t", price: 1600, image: "images/anavar-alpha.png" },
    //   { name: "Anavar Bodytech 10mg100t", price: 1350, image: "images/anavar-body.png" },
       { name: "Anavar Meditech 10mg100t", price: 1350, image: "images/anavar10-medi.png" },
-      { name: "Anavar SAAnabolic 10mg100t", price: 1600, image: "images/anavar-sa.png" },
+      { name: "Anavar SAAnabolic 10mg100t", price: 1750, image: "images/anavar-sa.png" },
       { name: "Anavar Platinum 10mg100t", price: 1800, image: "images/anavar-plat.png" },
       { name: "Anavar Beligas 10mg100t", price: 1900, image: "images/anavar10100-beligas.png" },
       { name: "Anavar BPMedical 15mg50t", price: 1400, image: "images/anavar-bp.png" },
-      { name: "Anavar Synctech 15mg100t", price: 1900, image: "images/anavar-sync.png" },
+      { name: "Anavar Synctech 15mg100t", price: 2000, image: "images/anavar-sync.png" },
       { name: "Anavar Meditech 50mg50t", price: 3000, image: "images/anavar50-medi.png" },
       // { name: "Anavar Beligas 50mg50t", price: 3000, image: "images/anavar5050-beligas.png" },
       { name: "Anavar Beligas 50mg100t", price: 3900, image: "images/anavar50100-beligas.png" }
@@ -167,7 +167,7 @@ const products = {
       { name: "Clen AlphaPharma 40mcg50t", price: 600, image: "images/clen-alpha.png" },
       { name: "Clen Beligas 40mcg50t\n&nbsp;\n&nbsp;", price: 1300, image: "images/clen50-beligas.png" },
       { name: "Clen Gainzlab 40mcg100t", price: 580, image: "images/clen-gain.png" },
-      { name: "Clen Synctech 40mcg100t", price: 750, image: "images/clen-sync.png" },
+      { name: "Clen Synctech 40mcg100t", price: 850, image: "images/clen-sync.png" },
 //      { name: "Clen Bodytech 40mcg100t", price: 780, image: "images/clen-body.png" },
       { name: "Clen Meditech 40mcg100t", price: 780, image: "images/clen-medi.png" },
       { name: "Clen EuroMed 40mcg100t", price: 800, image: "images/clen-euro.png" },
@@ -201,7 +201,7 @@ const products = {
       { name: "T3 Gainzlab 25mcg100t", price: 580, image: "images/t3-gain.png" },
  //     { name: "T3 Bodytech 25mcg100t", price: 780, image: "images/t3-body.png" },
       { name: "T3 Meditech 25mcg100t", price: 780, image: "images/t3-medi.png" },
-      { name: "T3 Synctech 25mcg100t", price: 800, image: "images/t3-sync.png" },
+      { name: "T3 Synctech 25mcg100t", price: 900, image: "images/t3-sync.png" },
       { name: "T3 BPMedical 25mcg100t", price: 1000, image: "images/t3-bp.png" },
       { name: "T3 Beligas 25mcg50t", price: 1200, image: "images/t350-beligas.png" },
       { name: "T3 Platinum 50mcg100t", price: 1200, image: "images/t3-plat.png" },
@@ -212,7 +212,7 @@ const products = {
       { name: "Stanotab Gainzlab 10mg100t", price: 700, image: "images/stanotab-gainz.png" },
       { name: "Stanotab AlphaPharma 10mg50t", price: 1000, image: "images/stanotab-alpha.png" },
       { name: "Stanotab EuroMed 10mg100t", price: 850, image: "images/stanotab-euro.png" },
-      { name: "Stanotab Synctech 10mg100t", price: 850, image: "images/stanotab-sync.png" },
+      { name: "Stanotab Synctech 10mg100t", price: 950, image: "images/stanotab-sync.png" },
       { name: "Stanotab Meditech 10mg100t", price: 900, image: "images/stanotab-medi.png" },
    //   { name: "Stanotab Bodytech 10mg100t", price: 900, image: "images/stanotab-body.png" },
 
@@ -246,8 +246,8 @@ const products = {
     ],
     "Oral etc": [
       { name: "Test เม็ด Beligas 40mg50t", price: 3090, image: "images/testเม็ด-beligas.png" },
-      { name: "Mix1 Synctech 15+10mg50t", price: 1550, image: "images/mix1-sync.png" },
-      { name: "Mix2 Synctech 20+10mg50t", price: 1700, image: "images/mix2-sync.png" },
+      { name: "Mix1 Synctech 15+10mg50t", price: 1650, image: "images/mix1-sync.png" },
+      { name: "Mix2 Synctech 20+10mg50t", price: 1800, image: "images/mix2-sync.png" },
       { name: "DNP BPMedical 50mg50t ", price: 1350, image: "images/dnp-bp.png" },
       { name: "Telomed SAAnabolic 40mg50t", price: 880, image: "images/telomed-sa.png" }
     ]
@@ -264,7 +264,7 @@ const products = {
       { name: "TestC Beligas 250mg", price: 1600, image: "images/testc250-beligas.png" },
       { name: "TestC AlphaPharma 250mg", price: 1300, image: "images/testc-alpha.png" },
       { name: "TestC BPMedical 250mg", price: 1300, image: "images/testc-bp.png" },
-      { name: "TestC Synctech 300mg", price: 1100, image: "images/testc-sync.png" }
+      { name: "TestC Synctech 300mg", price: 1200, image: "images/testc-sync.png" }
     //  { name: "TestC Gainzlab 300mg", price: 840, image: "images/testc-gainz.png" }
     ],
     "TestE": [
@@ -274,7 +274,7 @@ const products = {
       { name: "TestE BPMedical 250mg", price: 1300, image: "images/teste-bp.png" },
       { name: "TestE Bayer 250mg", price: 0, image: "images/teste-bayer.png" },
     //  { name: "TestE Bodytech 300mg", price: 1100, image: "images/teste-body.png" },
-      { name: "TestE Synctech 300mg", price: 1100, image: "images/teste-sync.png" },
+      { name: "TestE Synctech 300mg", price: 1200, image: "images/teste-sync.png" },
       { name: "TestE SAAnabolic 250mg", price: 1100, image: "images/teste250-sa.png" },
   //    { name: "TestE EuroMed 300mg", price: 1100, image: "images/teste-euro.png" },
       { name: "TestE Platinum 300mg", price: 1200, image: "images/teste-plat.png" },
@@ -284,7 +284,7 @@ const products = {
     "TestProp": [
       { name: "TestProp Gainzlab 100mg", price: 630, image: "images/testprop-gainz.png" },
       { name: "TestProp SAAnabolic 100mg", price: 700, image: "images/testprop-sa.png" },
-      { name: "TestProp Synctech 100mg", price: 700, image: "images/testprop-sync.png" },
+      { name: "TestProp Synctech 100mg", price: 850, image: "images/testprop-sync.png" },
    //   { name: "TestProp Bodytech 100mg", price: 830, image: "images/testprop-body.png" },
       { name: "TestProp Meditech 100mg", price: 830, image: "images/testprop-medi.png" },
       { name: "TestProp EuroMed 100mg", price: 850, image: "images/testprop-euro.png" },
@@ -301,7 +301,7 @@ const products = {
       { name: "Sustanon Beligas 250mg", price: 1300, image: "images/sus250-beligas.png" },
       { name: "Sustanon BPMedical 250mg", price: 1250, image: "images/sus-bp.png" },
       { name: "Sustanon Platinum 250mg", price: 1400, image: "images/sus-plat.png" },
-      { name: "Sustanon Synctech 400mg", price: 0, image: "images/sus-sa.png" },
+      { name: "Sustanon Synctech 400mg", price: 1400, image: "images/sus-sa.png" },
       { name: "Sustanon Beligas 500mg", price: 2250, image: "images/sus500-beligas.png" }
     ],
     "Test Suspension": [
@@ -310,7 +310,7 @@ const products = {
     ],
     "TrenA": [
       { name: "TrenA Beligas 100mg", price: 1900, image: "images/trena-beligas.png" },
-      { name: "TrenA Synctech 100mg", price: 1400, image: "images/trena-sync.png" },
+      { name: "TrenA Synctech 100mg", price: 1500, image: "images/trena-sync.png" },
       { name: "TrenA Gainzlab 100mg", price: 1400, image: "images/trena-gainz.png" },
       { name: "TrenA SAAnabolic 100mg", price: 1500, image: "images/trena-sa.png" },
       { name: "TrenA AlphaPharma 100mg", price: 2100, image: "images/trena-alpha.png" },
@@ -324,7 +324,7 @@ const products = {
       { name: "TrenE Platinum 150mg", price: 1900, image: "images/trene-plat.png" },
       { name: "TrenE Meditech 200mg", price: 1600, image: "images/trene-medi.png" },
    //   { name: "TrenE Bodytech 200mg", price: 1600, image: "images/trene-body.png" },
-      { name: "TrenE Synctech 200mg", price: 1650, image: "images/trene-sync.png" },
+      { name: "TrenE Synctech 200mg", price: 1750, image: "images/trene-sync.png" },
       { name: "TrenE Beligas 200mg", price: 2200, image: "images/trene-beligas.png" },
       { name: "TrenE SAAnabolic 200mg", price: 1900, image: "images/trene-sa.png" },
       { name: "TrenE BPMedical 200mg", price: 2300, image: "images/trene-bp.png" },
@@ -356,7 +356,7 @@ const products = {
     "MastE": [
       { name: "MastE Meditech 200mg", price: 1500, image: "images/maste-medi.png" },
       { name: "MastE Beligas 200mg", price: 2040, image: "images/maste-beligas.png" },
-      { name: "MastE Synctech 200mg", price: 1600, image: "images/maste-sync.png" },
+      { name: "MastE Synctech 200mg", price: 1700, image: "images/maste-sync.png" },
       { name: "MastE SAAnabolic 200mg", price: 2400, image: "images/maste-sa.png" },
       { name: "MastE Platinum 200mg", price: 1900, image: "images/maste-plat.png" },
       { name: "MastE BPMedical 200mg", price: 2300, image: "images/maste-bp.png" }
@@ -364,7 +364,7 @@ const products = {
     ],
     "MastP": [
       { name: "MastP Gainzlab 100mg", price: 1200, image: "images/mastp-gainz.png" },
-      { name: "MastP Synctech 100mg", price: 1300, image: "images/mastp-sync.png" },
+      { name: "MastP Synctech 100mg", price: 1400, image: "images/mastp-sync.png" },
       { name: "MastP SAAnabolic 100mg", price: 1500, image: "images/mastp-sa.png" },
       { name: "MastP Beligas 100mg", price: 2400, image: "images/mastp-beligas.png" },
    //   { name: "MastP Bodytech 100mg", price: 1400, image: "images/mastp-body.png" },
@@ -384,7 +384,7 @@ const products = {
       { name: "Primo AlphaPharma 100mg", price: 2500, image: "images/primo-alpha.png" },
       { name: "Primo Beligas 100mg", price: 2200, image: "images/primo100-beligas.png" },
       { name: "Primo Beligas 200mg", price: 2600, image: "images/primo200-beligas.png" },
-      { name: "Primo Synctech 150mg", price: 1850, image: "images/primo-sync.png" }
+      { name: "Primo Synctech 150mg", price: 1950, image: "images/primo-sync.png" }
     ],
     "NPP": [
     //  { name: "NPP Bodytech 100mg", price: 1200, image: "images/npp-body.png" },
@@ -401,7 +401,7 @@ const products = {
       { name: "EQ Gainzlab 300mg", price: 1000, image: "images/eq-gainz.png" },
       { name: "EQ SAAnabolic 300mg", price: 1400, image: "images/eq-sa.png" },
       { name: "EQ Beligas 300mg", price: 1800, image: "images/eq-beligas.png" },
-      { name: "EQ Synctech 400mg", price: 1400, image: "images/eq-sync.png" },
+      { name: "EQ Synctech 400mg", price: 1500, image: "images/eq-sync.png" },
    //   { name: "EQ Bodytech 400mg", price: 1500, image: "images/eq2-body.png" },
       { name: "EQ Platinum 400mg", price: 1900, image: "images/eq-plat.png" },
       { name: "EQ Beligas 500mg", price: 1900, image: "images/eq2-beligas.png" }
@@ -415,7 +415,7 @@ const products = {
       { name: "Deca Gainzlab 300mg", price: 1000, image: "images/deca-gainz.png" },
    //   { name: "Deca SAAnabolic 300mg", price: 1350, image: "images/deca-sa.png" },
       { name: "Deca SAAnabolic 250mg", price: 1350, image: "images/deca250-sa.png" },
-      { name: "Deca Synctech 300mg", price: 1350, image: "images/deca-sync.png" },
+      { name: "Deca Synctech 300mg", price: 1450, image: "images/deca-sync.png" },
       { name: "Deca EuroMed MIX 300mg", price: 1500, image: "images/deca-euro.png" },
       { name: "Deca Beligas 300mg", price: 1600, image: "images/deca300-beligas.png" },
       { name: "Deca Platinum 300mg", price: 1800, image: "images/deca-plat.png" },
@@ -441,7 +441,7 @@ const products = {
       { name: "Bac Water SAAnabolic 10ml", price: 500, image: "images/bac-sa.png" },
       { name: "Bac Water BPMedical 10ml", price: 450, image: "images/bac-bp.png" },
       { name: "Bac Water Beligas 30ml", price: 580, image: "images/bac-beligas.png" },
-      { name: "Bac Water Synctech 12ml", price: 250, image: "images/bac-sync.png" }
+      { name: "Bac Water Synctech 12ml", price: 200, image: "images/bac-sync.png" }
     ]
   },
   "SARMs": {
@@ -461,7 +461,7 @@ const products = {
     ],
     "GW501516": [
       { name: "GW-501516 Meditech/Bodytech 20mg50t", price: 1450, image: "images/gw-medi.png" },
-      { name: "GW-501516 Synctech 15mg50t", price: 1450, image: "images/gw-sync.png" },
+      { name: "GW-501516 Synctech 15mg50t", price: 1300, image: "images/gw-sync.png" },
       { name: "GW-501516 SAAnabolic 10mg60t", price: 1050, image: "images/gw-sa.png" },
       { name: "GW-501516 BPMedical 10mg90t", price: 2200, image: "images/gw-bp.png" },
       { name: "GW-501516 Beligas 10mg50t", price: 1400, image: "images/gw50-beligas.png" },
@@ -470,6 +470,7 @@ const products = {
     "MK2866": [
       { name: "MK-2866 Meditech/Bodytech 20mg50t", price: 1350, image: "images/2866-medi.png" },
       { name: "MK-2866 BPMedical 10mg90t", price: 1900, image: "images/2866-bp.png" },
+      { name: "MK-2866 Synctech 15mg50t", price: 1150, image: "" },
       { name: "MK-2866 SAAnabolic 10mg100t", price: 1200, image: "images/2866-sa.png" },
       { name: "MK-2866 Beligas 15mg50t", price: 1600, image: "images/2866-beligas.png" },
       { name: "MK-2866 Beligas 15mg90t", price: 1800, image: "images/286690-beligas.png" },
@@ -506,7 +507,7 @@ const products = {
       { name: "HGH Meditech 100iu", price: 3900, image: "images/hgh-medi.png" },
       { name: "HGH Platinum 100iu", price: 5200, image: "images/hgh-plat.png" },
       { name: "HGH Beligas 100iu", price: 8800, image: "images/hgh-beligas.png" },
-      { name: "HGH Synctech 120iu", price: 5000, image: "images/hgh-sync.png" },
+      { name: "HGH Synctech 120iu", price: 5500, image: "images/hgh-sync.png" },
       { name: "HGH SAAnabolic 120iu", price: 5500, image: "images/hgh-sa.png" },
       { name: "HGH SAAnabolic 80iu", price: 3900, image: "images/hgh160-sa.png" },
       { name: "HGH SAAnabolic 160iu", price: 7500, image: "images/hgh160-sa.png" },
@@ -530,7 +531,7 @@ const products = {
       { name: "IGF-1 LR3 Beligas 100mcg", price: 900, image: "images/igf1100mcg-beligas.png" },
       { name: "IGF-1 LR3 Beligas 1mg", price: 4000, image: "images/igf11mg-beligas.png" },
       { name: "IGF-1 DES Beligas 1mg", price: 4000, image: "images/des-beligas.png" },
-      { name: "IGF-1 LR3 Synctech 2000mcg", price: 4500, image: "images/igf1-sync.png" },
+      { name: "IGF-1 LR3 Synctech 2000mcg", price: 2900, image: "images/igf1-sync.png" },
       { name: "IGF-1 INCRELEX 400mg", price: 8900, image: "images/igf1-increlex.png" }
     ],
     "HCG": [
@@ -555,7 +556,7 @@ const products = {
     "Peptide etc": [
       { name: "MOTS-C 10mg Wellness", price: 1950, image: "" },
       { name: "MOTS-C 20mg Muse", price: 2400, image: "images/mots-muse.png" },
-      { name: "SLU-PP-332 SAAnabolic 60t", price: 1750, image: "images/slp-sa.png" },
+      { name: "SLU-PP-332 SAAnabolic 60t", price: 1550, image: "images/slp-sa.png" },
       { name: "SLU-PP-332 Wellness 250mcg100t", price: 2000, image: "" },
       { name: "SLU-PP-332 BPmedical 400mcg60t", price: 1700, image: "images/slp-bp.png" },
       { name: "5-Amino-1mq SAAnabolic 60t", price: 1350, image: "" },
@@ -655,6 +656,7 @@ const products = {
     ],
     "PCT etc": [
       { name: "Enclomiphene Citrate BPMedical 25mg30t (SERMs)", price: 1900, image: "images/clomid-medi.png" },
+      { name: "Enclomiphene Citrate", price: 1850, image: "" },
       { name: "Toremifene Citrate SAAnabolic 30mg60t", price: 2250, image: "images/toremax-sa.png" },
       { name: "Raloxifene SAAnabolic 30mg60t", price: 1440, image: "images/levitra-sa.png" }
     ]
@@ -777,7 +779,7 @@ const products = {
       { name: "Cialis Beligas 5mg100t", price: 1720, image: "images/cialis100-beligas.png" },
       { name: "Cialis Beligas 25mg100t", price: 2490, image: "images/cialis25100-beligas.png" },
       { name: "Tadalafil BPMedical 20mg10t", price: 1200, image: "images/cialis-bp.png" },
-      { name: "Tadalafil SAAnabolic 5mg100t", price: 1450, image: "images/cialis-sa.png" }
+      { name: "Tadalafil SAAnabolic 5mg100t", price: 1250, image: "images/cialis-sa.png" }
     ],
     "Viagra": [
       { name: "Viagra Beligas 50mg50t", price: 1500, image: "images/viagra-beligas.png" }
