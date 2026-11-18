@@ -538,7 +538,7 @@ const products = {
       { name: "HCG Beligas 5000iu", price: 1400, image: "images/hcg-beligas.png" },
       { name: "HCG Global 5000iu", price: 1100, image: "images/hcg-global.png" },
       { name: "HCG BPMedical 5000iu", price: 1150, image: "images/hcg-bp.png" },
-      { name: "HCG AlphaPharma 15000iu", price: 2100, image: "images/hcg-alpha.png" }
+      { name: "HCG AlphaPharma 15000iu", price: 2400, image: "images/hcg-alpha.png" }
       // { name: "HCG SAAnabolic 15000iu", price: 1800, image: "images/hcg-sa.png" }
     ],
     "TB500/BPC157": [
@@ -651,7 +651,7 @@ const products = {
       { name: "HCG Beligas 5000iu", price: 1400, image: "images/hcg-beligas.png" },
       { name: "HCG Global 5000iu", price: 1100, image: "images/hcg-global.png" },
       { name: "HCG BPMedical 5000iu", price: 1150, image: "images/hcg-bp.png" },
-      { name: "HCG AlphaPharma 15000iu", price: 2100, image: "images/hcg-alpha.png" }
+      { name: "HCG AlphaPharma 15000iu", price: 2400, image: "images/hcg-alpha.png" }
       // { name: "HCG SAAnabolic 15000iu", price: 1800, image: "images/hcg-sa.png" }
     ],
     "PCT etc": [
