@@ -779,7 +779,7 @@ const products = {
       { name: "Cialis Beligas 5mg100t", price: 1720, image: "images/cialis100-beligas.png" },
       { name: "Cialis Beligas 25mg100t", price: 2490, image: "images/cialis25100-beligas.png" },
       { name: "Tadalafil BPMedical 20mg10t", price: 1200, image: "images/cialis-bp.png" },
-      { name: "Tadalafil SAAnabolic 5mg100t", price: 1250, image: "images/cialis-sa.png" }
+      { name: "Tadalafil SAAnabolic 10mg60t", price: 1250, image: "images/cialis-sa.png" }
     ],
     "Viagra": [
       { name: "Viagra Beligas 50mg50t", price: 1500, image: "images/viagra-beligas.png" }
